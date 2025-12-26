@@ -1,0 +1,162 @@
+/* --- Global Styling --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #8127e0, #1c3766);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* --- Main Container --- */
+.weather-container {
+  width: 100%;
+  max-width: 380px; /* keeps card small and elegant */
+  background: rgba(38, 39, 117, 0.18);
+  padding: 26px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+backdrop-filter: blur(20px);
+border-radius: 22px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+
+}
+
+/* Smooth hover on large screens */
+@media (min-width: 768px) {
+  .weather-container:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+  }
+}
+
+/* --- Header --- */
+.weather-container h1 {
+  margin-bottom: 22px;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  font-weight: 600;
+}
+
+/* --- Search Box --- */
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border: none;
+  background: #ffffff;
+  color: #333;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+  white-space: nowrap;
+}
+
+.search-box button:hover {
+  background: #eaeaea;
+}
+
+/* --- Error Message --- */
+.error {
+  background: #ff4d4d;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* --- Weather Box --- */
+.weather-box {
+  margin-top: 22px;
+  padding: 22px;
+  background: rgba(108, 17, 228, 0.22);
+  border-radius: 18px;
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.14);
+}
+
+.weather-box h2 {
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+  margin-bottom: 8px;
+}
+
+.weather-box img {
+  width: clamp(65px, 15vw, 100px);
+  margin: 10px 0;
+}
+
+.weather-box h3 {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  margin-bottom: 8px;
+}
+
+.weather-box h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  margin: 10px 0;
+  font-weight: 700;
+}
+
+.weather-box p {
+  margin: 5px 0;
+  font-size: clamp(0.9rem, 1.4vw, 1rem);
+  opacity: 0.9;
+}
+
+/* --- RESPONSIVE BREAKPOINTS --- */
+
+/* Small phones (under 360px) */
+@media (max-width: 360px) {
+  .weather-container {
+    padding: 18px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+}
+
+/* Tablets */
+@media (min-width: 600px) and (max-width: 900px) {
+  .weather-container {
+    max-width: 420px;
+    padding: 30px;
+  }
+}
+
+/* Large screens (desktops) */
+@media (min-width: 1200px) {
+  body {
+    padding-top: 40px;
+  }
+
+  .weather-container {
+    max-width: 420px;
+  }
+}
